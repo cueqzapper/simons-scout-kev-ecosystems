@@ -1,0 +1,60 @@
+KEV catalogue 2026.11.30 released 2026-11-30T19:44:39.2733Z entries 1810
+year  kev  any  npm  PyPI  Maven  Packagist  NuGet  Go  RubyGems  crates.io
+2021  311   24    1     3     10          1      8   1         0          0
+2022  555   40    3     2     20          8      4   1         2          0
+2023  187   16    2     2     11          1      2   3         0          1
+2024  186    8    0     1      5          2      0   0         0          0
+2025  245   17    2     1      5          8      1   2         2          0
+2026  326   35    7    15      3          6      1   4         0          0
+2025-01-23 CVE-2020-11023 {'npm': ['jquery'], 'Maven': ['org.webjars.npm:jquery'], 'Packagist': ['components/jquery'], 'NuGet': ['jQuery'], 'RubyGems': ['jquery-rails']}
+2025-02-20 CVE-2025-23209 {'Packagist': ['craftcms/cms']}
+2025-04-01 CVE-2025-24813 {'Maven': ['org.apache.tomcat.embed:tomcat-embed-core', 'org.apache.tomcat:tomcat-catalina']}
+2025-05-02 CVE-2024-58136 {'Packagist': ['yiisoft/yii2']}
+2025-05-05 CVE-2025-3248 {'PyPI': ['langflow', 'langflow-base']}
+2025-06-02 CVE-2025-35939 {'Packagist': ['craftcms/cms']}
+2025-06-02 CVE-2024-56145 {'Packagist': ['craftcms/cms']}
+2025-06-10 CVE-2025-24016 {'Go': ['github.com/wazuh/wazuh']}
+2025-07-07 CVE-2019-5418 {'RubyGems': ['actionview']}
+2025-07-07 CVE-2016-10033 {'Packagist': ['phpmailer/phpmailer']}
+2025-09-29 CVE-2021-21311 {'Packagist': ['vrana/adminer']}
+2025-10-02 CVE-2017-1000353 {'Maven': ['org.jenkins-ci.main:jenkins-core']}
+2025-10-09 CVE-2021-43798 {'Go': ['github.com/grafana/grafana']}
+2025-10-24 CVE-2025-54236 {'Packagist': ['magento/community-edition', 'magento/project-community-edition']}
+2025-10-30 CVE-2025-24893 {'Maven': ['org.xwiki.platform:xwiki-platform-search-solr-ui']}
+2025-12-05 CVE-2025-55182 {'npm': ['react-server-dom-parcel', 'react-server-dom-turbopack', 'react-server-dom-webpack']}
+2025-12-11 CVE-2025-58360 {'Maven': ['org.geoserver.web:gs-web-app', 'org.geoserver:gs-wms']}
+2026-01-12 CVE-2025-8110 {'Go': ['gogs.io/gogs']}
+2026-01-22 CVE-2025-31125 {'npm': ['vite']}
+2026-01-22 CVE-2025-54313 {'npm': ['@pkgr/core', 'eslint-config-prettier', 'eslint-plugin-prettier']}
+2026-02-05 CVE-2025-11953 {'npm': ['@react-native-community/cli', '@react-native-community/cli-server-api']}
+2026-02-20 CVE-2025-49113 {'Packagist': ['roundcube/roundcubemail']}
+2026-03-11 CVE-2025-68613 {'npm': ['n8n']}
+2026-03-20 CVE-2025-32432 {'Packagist': ['craftcms/cms']}
+2026-03-20 CVE-2025-54068 {'Packagist': ['livewire/livewire']}
+2026-03-25 CVE-2026-33017 {'PyPI': ['langflow']}
+2026-03-26 CVE-2026-33634 {'Go': ['github.com/aquasecurity/trivy']}
+2026-04-16 CVE-2026-34197 {'Maven': ['org.apache.activemq:activemq-all', 'org.apache.activemq:activemq-broker']}
+2026-04-23 CVE-2026-39987 {'PyPI': ['marimo']}
+2026-05-08 CVE-2026-42208 {'PyPI': ['litellm']}
+2026-05-21 CVE-2025-34291 {'PyPI': ['langflow']}
+2026-05-22 CVE-2026-9082 {'Packagist': ['drupal/core']}
+2026-05-27 CVE-2026-45321 {'npm': ['@tanstack/arktype-adapter', '@tanstack/eslint-plugin-router', '@tanstack/eslint-plugin-start']}
+2026-06-08 CVE-2026-42271 {'PyPI': ['litellm']}
+2026-07-07 CVE-2026-55255 {'PyPI': ['langflow']}
+2026-07-21 CVE-2026-0770 {'PyPI': ['langflow']}
+2026-08-04 CVE-2026-34486 {'Maven': ['org.apache.tomcat:tomcat', 'org.apache.tomcat:tomcat-tribes']}
+2026-08-17 CVE-2025-62593 {'PyPI': ['ray']}
+2026-08-19 CVE-2026-64849 {'PyPI': ['mlflow']}
+2026-08-25 CVE-2026-60004 {'Go': ['code.gitea.io/gitea', 'gitea.dev']}
+2026-08-26 CVE-2021-23758 {'NuGet': ['AjaxNetProfessional']}
+2026-09-02 CVE-2026-59822 {'PyPI': ['litellm']}
+2026-09-02 CVE-2026-48710 {'PyPI': ['starlette']}
+2026-10-08 CVE-2016-3081 {'Maven': ['org.apache.struts:struts2-core']}
+2026-10-08 CVE-2023-22894 {'npm': ['@strapi/strapi']}
+2026-10-27 CVE-2026-111497 {'PyPI': ['brotli', 'brotlicffi'], 'Go': ['github.com/andybalholm/brotli']}
+2026-11-09 CVE-2026-102895 {'PyPI': ['gpustack']}
+2026-11-18 CVE-2026-40217 {'PyPI': ['litellm']}
+2026-11-23 CVE-2026-133968 {'PyPI': ['monailabel']}
+2026-11-24 CVE-2026-132165 {'Packagist': ['drupal/core']}
+2026-11-25 CVE-2026-133469 {'npm': ['xo-server']}
+2026-11-27 CVE-2026-136716 {'Packagist': ['drupal/core']}
